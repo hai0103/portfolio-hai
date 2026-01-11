@@ -1,0 +1,83 @@
+.about-section {
+    animation: fadeIn 0.6s ease;
+}
+
+.about-intro {
+    margin-bottom: var(--spacing-xl);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.subsection-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+    color: var(--text-primary);
+}
+
+/* Services Section */
+.services-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Skills Section */
+.skills-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.skill-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.skill-icon {
+    animation: fadeIn 0.6s ease backwards;
+}
+
+/* Soft Skills */
+.soft-skills {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+}
+
+.soft-skills-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-primary);
+}
+
+.soft-skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-sm);
+}
+
+.soft-skill-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.skill-bullet {
+    color: var(--accent-yellow);
+    font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skill-icons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+        gap: var(--spacing-sm);
+    }
+
+    .soft-skills-list {
+        grid-template-columns: 1fr;
+    }
+}
