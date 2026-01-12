@@ -25,6 +25,70 @@
     margin-bottom: var(--spacing-xl);
 }
 
+/* Tech Stack Categories */
+.tech-category {
+    margin-bottom: var(--spacing-xl);
+}
+
+.tech-category-title {
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: var(--accent-brown);
+    margin-bottom: var(--spacing-md);
+    text-transform: uppercase;
+}
+
+.tech-stack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: var(--spacing-md);
+    padding-left: var(--spacing-md);
+}
+
+.tech-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0px;
+    /* background-color: var(--bg-card); */
+    /* border: 1px solid var(--border-color); */
+    /* border-radius: var(--radius-sm); */
+    transition: var(--transition-normal);
+    cursor: pointer;
+}
+
+.tech-item:hover {
+    /* background-color: var(--bg-hover); */
+    /* border-color: var(--accent-yellow); */
+    transform: translateY(-2px);
+}
+
+.tech-icon {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tech-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.tech-name {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.tech-item:hover .tech-name {
+    color: var(--text-primary);
+}
+
 .skill-icons-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
@@ -38,10 +102,10 @@
 
 /* Soft Skills */
 .soft-skills {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-md);
-    padding: var(--spacing-lg);
+    /* background-color: var(--bg-card); */
+    /* border: 1px solid var(--border-color); */
+    /* border-radius: var(--radius-md); */
+    /* padding: var(--spacing-lg); */
 }
 
 .soft-skills-title {
@@ -66,7 +130,7 @@
 }
 
 .skill-bullet {
-    color: var(--accent-yellow);
+    color: var(--accent-brown);
     font-size: 1.2rem;
 }
 

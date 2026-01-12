@@ -117,14 +117,15 @@
     align-items: flex-start;
     gap: var(--spacing-sm);
     margin-bottom: var(--spacing-md);
-    padding: var(--spacing-sm);
+    /* padding: var(--spacing-sm); */
+    padding: 16px 0px;
     border-radius: var(--radius-sm);
     transition: var(--transition-fast);
 }
 
-.contact-item:hover {
+/* .contact-item:hover {
     background-color: var(--bg-card);
-}
+} */
 
 .contact-icon {
     width: 40px;
@@ -204,7 +205,7 @@
         height: auto;
         border-right: none;
         border-bottom: 1px solid var(--border-color);
-        padding: var(--spacing-md);
+        padding: var(--spacing-sm) var(--spacing-md);
     }
 
     .sidebar-content {
@@ -212,6 +213,7 @@
         flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
+        gap: var(--spacing-sm);
     }
 
     .avatar-container {
@@ -219,62 +221,142 @@
     }
 
     .avatar {
-        width: 100px;
-        height: 100px;
+        width: 70px;
+        height: 70px;
+    }
+
+    .status-indicator {
+        width: 12px;
+        height: 12px;
+        bottom: 2px;
+        right: 2px;
+        border-width: 2px;
     }
 
     .profile-info {
         text-align: left;
         margin-bottom: 0;
         flex: 1;
-        margin-left: var(--spacing-md);
+        margin-left: var(--spacing-sm);
     }
 
     .profile-name {
-        font-size: 1.25rem;
+        font-size: 1.1rem;
+        margin-bottom: 0.25rem;
+    }
+
+    .profile-title {
+        font-size: 0.8rem;
     }
 
     .sidebar-divider {
         width: 100%;
-        margin: var(--spacing-sm) 0;
+        margin: var(--spacing-xs) 0;
+    }
+
+    /* Override flexbox with grid for better layout */
+    .sidebar-content {
+        display: grid !important;
+        grid-template-columns: auto 1fr !important;
+        grid-template-rows: auto auto auto auto !important;
+        gap: var(--spacing-md) !important;
+        align-items: start !important;
+    }
+
+    .avatar-container {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        margin-bottom: 0 !important;
+    }
+
+    .profile-info {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        margin-left: 0 !important;
+    }
+
+    .sidebar-divider {
+        grid-column: 1 / -1 !important;
+        grid-row: 3 !important;
     }
 
     .contact-info {
-        display: flex;
-        flex-wrap: wrap;
-        gap: var(--spacing-sm);
+        display: flex !important;
+        grid-column: 2 !important;
+        grid-row: 1 / 3 !important;
+        flex-direction: column !important;
+        gap: var(--spacing-xs) !important;
+        margin: 0 !important;
     }
 
     .contact-item {
-        flex: 1;
-        min-width: 200px;
-        margin-bottom: 0;
+        padding: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+    .contact-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.85rem;
+    }
+
+    .contact-label {
+        font-size: 0.65rem;
+    }
+
+    .contact-value {
+        font-size: 0.75rem;
     }
 
     .social-links {
-        width: 100%;
-        justify-content: center;
-        margin-top: var(--spacing-sm);
+        grid-column: 1 / -1 !important;
+        grid-row: 4 !important;
+        width: auto !important;
+        margin-top: 0 !important;
     }
 }
 
 @media (max-width: 576px) {
+    .sidebar {
+        padding: var(--spacing-sm);
+    }
+
     .sidebar-content {
         flex-direction: column;
         align-items: center;
+        text-align: center;
+    }
+
+    .avatar {
+        width: 60px;
+        height: 60px;
     }
 
     .profile-info {
         text-align: center;
         margin-left: 0;
-        margin-top: var(--spacing-sm);
+        margin-top: var(--spacing-xs);
+    }
+
+    .profile-name {
+        font-size: 1rem;
+    }
+
+    .profile-title {
+        font-size: 0.75rem;
     }
 
     .contact-info {
-        flex-direction: column;
+        display: none;
     }
 
-    .contact-item {
-        width: 100%;
+    .social-links {
+        gap: 0.5rem;
+    }
+
+    .social-links .social-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
     }
 }

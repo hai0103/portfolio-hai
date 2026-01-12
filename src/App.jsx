@@ -1,5 +1,6 @@
 import React from 'react';
 import { NavigationProvider, useNavigation } from './context/NavigationContext';
+import { LanguageProvider } from './context/LanguageContext';
 import Layout from './components/Layout';
 import About from './sections/About';
 import Resume from './sections/Resume';
@@ -39,9 +40,11 @@ function AppContent() {
 
 function App() {
   return (
-    <NavigationProvider>
-      <AppContent />
-    </NavigationProvider>
+    <LanguageProvider>
+      <NavigationProvider>
+        <AppContent />
+      </NavigationProvider>
+    </LanguageProvider>
   );
 }
 

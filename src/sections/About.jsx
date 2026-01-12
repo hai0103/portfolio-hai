@@ -1,6 +1,6 @@
 import React from 'react';
 import { personalInfo } from '../data/personalInfo';
-import { services, skillIcons, softSkills } from '../data/skills';
+import { services, techStack, softSkills } from '../data/skills';
 import '../styles/components.css';
 import './About.css';
 
@@ -21,8 +21,10 @@ const About = () => {
                     {services.map(service => (
                         <div key={service.id} className="col-md-6">
                             <div className="card service-card">
-                                <div className="card-icon">{service.icon}</div>
-                                <h4 className="card-title">{service.title}</h4>
+                                <div className="d-flex align-items-center gap-4 py-4">
+                                    <img className="card-icon-svg" src={service.icon} alt={service.title} />
+                                    <h4 className="card-title">{service.title}</h4>
+                                </div>
                                 <p className="card-description">{service.description}</p>
                             </div>
                         </div>
@@ -30,20 +32,68 @@ const About = () => {
                 </div>
             </div>
 
-            {/* Skills */}
+            {/* Tech Stack */}
             <div className="skills-section">
-                <h3 className="subsection-title">Skills</h3>
-                <div className="skill-icons-grid">
-                    {skillIcons.map((skill, index) => (
-                        <div
-                            key={index}
-                            className="skill-icon"
-                            title={skill.name}
-                            style={{ animationDelay: `${index * 0.1}s` }}
-                        >
-                            <span style={{ fontSize: '2.5rem' }}>{skill.icon}</span>
-                        </div>
-                    ))}
+                <h3 className="subsection-title">My Stack</h3>
+
+                {/* Frontend */}
+                <div className="tech-category">
+                    <h4 className="tech-category-title">FRONTEND</h4>
+                    <div className="tech-stack-grid">
+                        {techStack.frontend.map((tech, index) => (
+                            <div key={index} className="tech-item" title={tech.name}>
+                                <span className="tech-icon">
+                                    <img src={tech.icon} alt={tech.name} />
+                                </span>
+                                <span className="tech-name">{tech.name}</span>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Backend */}
+                <div className="tech-category">
+                    <h4 className="tech-category-title">BACKEND</h4>
+                    <div className="tech-stack-grid">
+                        {techStack.backend.map((tech, index) => (
+                            <div key={index} className="tech-item" title={tech.name}>
+                                <span className="tech-icon">
+                                    <img src={tech.icon} alt={tech.name} />
+                                </span>
+                                <span className="tech-name">{tech.name}</span>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Database */}
+                <div className="tech-category">
+                    <h4 className="tech-category-title">DATABASE</h4>
+                    <div className="tech-stack-grid">
+                        {techStack.database.map((tech, index) => (
+                            <div key={index} className="tech-item" title={tech.name}>
+                                <span className="tech-icon">
+                                    <img src={tech.icon} alt={tech.name} />
+                                </span>
+                                <span className="tech-name">{tech.name}</span>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Tools */}
+                <div className="tech-category">
+                    <h4 className="tech-category-title">TOOLS</h4>
+                    <div className="tech-stack-grid">
+                        {techStack.tools.map((tech, index) => (
+                            <div key={index} className="tech-item" title={tech.name}>
+                                <span className="tech-icon">
+                                    <img src={tech.icon} alt={tech.name} />
+                                </span>
+                                <span className="tech-name">{tech.name}</span>
+                            </div>
+                        ))}
+                    </div>
                 </div>
 
                 {/* Soft Skills */}

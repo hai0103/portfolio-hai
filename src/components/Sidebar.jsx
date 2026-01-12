@@ -1,5 +1,6 @@
 import React from 'react';
 import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPinterest } from 'react-icons/fa';
+import { HiOutlineMail, HiOutlinePhone, HiOutlineLocationMarker } from 'react-icons/hi';
 import { SiThreads } from 'react-icons/si';
 import { personalInfo } from '../data/personalInfo';
 import './Sidebar.css';
@@ -39,7 +40,7 @@ const Sidebar = () => {
                 <div className="contact-info">
                     <div className="contact-item">
                         <div className="contact-icon">
-                            <FaEnvelope />
+                            <HiOutlineMail />
                         </div>
                         <div className="contact-details">
                             <p className="contact-label">EMAIL</p>
@@ -51,7 +52,7 @@ const Sidebar = () => {
 
                     <div className="contact-item">
                         <div className="contact-icon">
-                            <FaPhone />
+                            <HiOutlinePhone />
                         </div>
                         <div className="contact-details">
                             <p className="contact-label">PHONE</p>
@@ -63,7 +64,7 @@ const Sidebar = () => {
 
                     <div className="contact-item">
                         <div className="contact-icon">
-                            <FaMapMarkerAlt />
+                            <HiOutlineLocationMarker />
                         </div>
                         <div className="contact-details">
                             <p className="contact-label">LOCATION</p>
@@ -116,6 +117,17 @@ const Sidebar = () => {
                             title="Pinterest"
                         >
                             <FaPinterest />
+                        </a>
+                    )}
+                    {personalInfo.zalo && (
+                        <a
+                            href={personalInfo.zalo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="social-icon"
+                            title="Zalo"
+                        >
+                            <img src="/assets/images/Icon_of_Zalo.svg" alt="Zalo" />
                         </a>
                     )}
                 </div>

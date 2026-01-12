@@ -2,7 +2,7 @@ export const education = [
     {
         id: 1,
         institution: "Military Technical Academy",
-        degree: "Bachelor of Science in Computer Science and Information Technology (B.Sc. CSIT)",
+        degree: "Graduated with a degree in Software Engineering - Information Technology.",
         period: "Aug 2016 - Jun 2021",
         major: "Software Engineering"
     }
@@ -11,12 +11,12 @@ export const education = [
 export const workExperience = [
     {
         id: 1,
-        position: "Frontend Developer",
+        position: "Software Engineer",
         company: "Alpaca Vietnam",
         type: "Insurance Core System and Insurance Services Provider",
         period: "Jan 2021 - Present",
         duration: "4+ years",
-        location: "Kathmandu, Nepal",
+        location: "Hanoi and Ho Chi Minh City, Vietnam",
         responsibilities: [
             "Part of the core development team, responsible for building the company's main products and services.",
             "Contributed to multiple project teams, from gathering requirements to implementing practical solutions. Always ready to support all teams.",
@@ -33,7 +33,7 @@ export const workExperience = [
         type: "Software Development Company",
         period: "Nov 2019 - Dec 2020",
         duration: "1 year 2 months",
-        location: "Kathmandu, Nepal",
+        location: "Hanoi, Vietnam",
         responsibilities: [
             "Progressed from an intern to a full-time employee.",
             "Participated in numerous outsource projects (web apps, Windows apps), making notable contributions and playing key roles during the final phase of employment."

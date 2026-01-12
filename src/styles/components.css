@@ -20,11 +20,21 @@
     display: inline-block;
 }
 
+.card-icon-svg {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition-normal);
+    cursor: pointer;
+}
+
 .card-title {
     font-size: 1.25rem;
     font-weight: 600;
     margin-bottom: var(--spacing-xs);
-    color: var(--text-primary);
+    color: var(--text-primary) !important;
 }
 
 .card-description {
@@ -38,6 +48,7 @@
     background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-secondary) 100%);
     position: relative;
     overflow: hidden;
+    border-radius: var(--radius-md) !important;
 }
 
 .service-card::before {
@@ -264,9 +275,9 @@
 
 /* Form Elements */
 .form-control {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-color);
-    color: var(--text-primary);
+    background: none !important;
+    border: 1px solid var(--border-light) !important;
+    color: var(--text-primary) !important;
     padding: 0.75rem 1rem;
     border-radius: var(--radius-sm);
     width: 100%;
@@ -280,7 +291,7 @@
 }
 
 .form-control::placeholder {
-    color: var(--text-muted);
+    color: var(--text-muted) !important;
 }
 
 textarea.form-control {
@@ -313,6 +324,11 @@ textarea.form-control {
     color: var(--bg-primary);
     border-color: var(--accent-yellow);
     transform: translateY(-3px);
+}
+
+.social-icon img {
+    width: 20px;
+    height: 20px;
 }
 
 /* Loading Spinner */

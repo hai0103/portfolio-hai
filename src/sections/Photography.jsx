@@ -15,11 +15,8 @@ const Photography = () => {
                 <div className="intro-card">
                     <FaCamera className="intro-icon" />
                     <div className="intro-content">
-                        <h3>My Photography Journey</h3>
-                        <p>{photography.bio}</p>
-                        <p className="equipment">
-                            <strong>Equipment:</strong> {photography.equipment}
-                        </p>
+                        <h3>My Photography Hobby</h3>
+                        <p>{photography.bio} {photography.equipment}</p>
                     </div>
                 </div>
             </div>
@@ -68,7 +65,7 @@ const Photography = () => {
             </div>
 
             {/* About Photography */}
-            <div className="photography-about">
+            <div className="photography-about d-none">
                 <h3>About My Photography</h3>
                 <div className="row g-4">
                     <div className="col-md-4">
